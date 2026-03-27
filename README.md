@@ -84,7 +84,7 @@ I am currently exploring consulting opportunities in:
 If you're interested in collaboration or consulting:
 
 - Email: [dayohey@gmail.com]  
-- LinkedIn: [(https://www.linkedin.com/in/daniel-yohey/)]
+- LinkedIn: [https://www.linkedin.com/in/daniel-yohey/]
 
 ---
 
